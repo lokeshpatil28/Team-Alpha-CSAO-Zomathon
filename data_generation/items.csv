@@ -1,0 +1,151 @@
+item_id,item_name,cuisine,category,veg_flag,price,popularity_score,margin
+1,Mughlai_Main_1,Mughlai,Main,1,286,0.802,0.439
+2,North Indian_Side_2,North Indian,Side,0,154,0.88,0.44
+3,Chinese_Drink_3,Chinese,Drink,0,41,0.75,0.575
+4,Italian_Main_4,Italian,Main,1,340,0.374,0.41
+5,South Indian_Side_5,South Indian,Side,0,138,0.46,0.219
+6,North Indian_Dessert_6,North Indian,Dessert,0,140,0.444,0.593
+7,Chinese_Side_7,Chinese,Side,1,86,0.253,0.226
+8,North Indian_Dessert_8,North Indian,Dessert,1,98,0.114,0.292
+9,North Indian_Main_9,North Indian,Main,1,443,0.131,0.564
+10,Chinese_Main_10,Chinese,Main,1,181,0.483,0.283
+11,North Indian_Side_11,North Indian,Side,0,97,0.798,0.576
+12,Chinese_Dessert_12,Chinese,Dessert,0,137,0.394,0.428
+13,Mughlai_Side_13,Mughlai,Side,1,164,0.45,0.309
+14,South Indian_Drink_14,South Indian,Drink,0,99,0.588,0.256
+15,Chinese_Drink_15,Chinese,Drink,0,110,0.481,0.358
+16,Chinese_Main_16,Chinese,Main,0,260,0.74,0.516
+17,Italian_Side_17,Italian,Side,1,120,0.923,0.54
+18,North Indian_Side_18,North Indian,Side,0,198,0.38,0.33
+19,Chinese_Drink_19,Chinese,Drink,1,130,0.605,0.353
+20,Mughlai_Dessert_20,Mughlai,Dessert,1,94,0.605,0.508
+21,South Indian_Side_21,South Indian,Side,0,94,0.2,0.376
+22,South Indian_Main_22,South Indian,Main,1,420,0.383,0.403
+23,South Indian_Dessert_23,South Indian,Dessert,0,118,0.306,0.231
+24,South Indian_Main_24,South Indian,Main,0,245,0.662,0.318
+25,Mughlai_Main_25,Mughlai,Main,0,287,0.268,0.557
+26,Chinese_Side_26,Chinese,Side,1,171,0.421,0.563
+27,Chinese_Main_27,Chinese,Main,1,300,0.836,0.544
+28,Chinese_Main_28,Chinese,Main,0,316,0.536,0.477
+29,North Indian_Main_29,North Indian,Main,0,339,0.567,0.481
+30,Chinese_Main_30,Chinese,Main,1,231,0.322,0.479
+31,Mughlai_Drink_31,Mughlai,Drink,0,95,0.133,0.444
+32,Italian_Side_32,Italian,Side,0,180,0.411,0.454
+33,Italian_Drink_33,Italian,Drink,0,129,0.987,0.297
+34,North Indian_Drink_34,North Indian,Drink,1,56,0.755,0.347
+35,Italian_Side_35,Italian,Side,1,90,0.835,0.519
+36,Chinese_Main_36,Chinese,Main,0,438,0.632,0.471
+37,North Indian_Main_37,North Indian,Main,0,326,0.414,0.238
+38,South Indian_Dessert_38,South Indian,Dessert,0,128,0.943,0.255
+39,Italian_Main_39,Italian,Main,0,330,0.587,0.478
+40,North Indian_Main_40,North Indian,Main,0,291,0.6,0.412
+41,Mughlai_Main_41,Mughlai,Main,0,319,0.602,0.553
+42,South Indian_Main_42,South Indian,Main,0,326,0.753,0.559
+43,Chinese_Dessert_43,Chinese,Dessert,1,205,0.176,0.265
+44,Italian_Dessert_44,Italian,Dessert,1,201,0.191,0.465
+45,Mughlai_Main_45,Mughlai,Main,0,373,0.723,0.461
+46,South Indian_Main_46,South Indian,Main,1,314,0.749,0.323
+47,North Indian_Side_47,North Indian,Side,0,165,0.339,0.298
+48,North Indian_Dessert_48,North Indian,Dessert,0,97,0.668,0.518
+49,Italian_Side_49,Italian,Side,0,143,0.878,0.292
+50,South Indian_Side_50,South Indian,Side,0,143,0.681,0.271
+51,Mughlai_Dessert_51,Mughlai,Dessert,1,206,0.895,0.499
+52,North Indian_Dessert_52,North Indian,Dessert,0,135,0.97,0.585
+53,Chinese_Dessert_53,Chinese,Dessert,0,156,0.253,0.423
+54,North Indian_Dessert_54,North Indian,Dessert,1,193,0.163,0.284
+55,South Indian_Drink_55,South Indian,Drink,0,66,0.366,0.329
+56,Italian_Drink_56,Italian,Drink,0,87,0.598,0.319
+57,North Indian_Side_57,North Indian,Side,0,103,0.922,0.405
+58,Italian_Side_58,Italian,Side,1,144,0.164,0.359
+59,South Indian_Main_59,South Indian,Main,1,322,0.438,0.238
+60,North Indian_Side_60,North Indian,Side,0,104,0.24,0.593
+61,South Indian_Drink_61,South Indian,Drink,1,88,0.134,0.529
+62,Chinese_Main_62,Chinese,Main,0,443,0.793,0.286
+63,Mughlai_Side_63,Mughlai,Side,0,188,0.275,0.365
+64,Italian_Drink_64,Italian,Drink,0,55,0.978,0.407
+65,Italian_Main_65,Italian,Main,1,271,0.77,0.3
+66,Mughlai_Main_66,Mughlai,Main,0,306,0.726,0.364
+67,Italian_Main_67,Italian,Main,0,275,0.594,0.486
+68,Italian_Drink_68,Italian,Drink,0,55,0.565,0.463
+69,North Indian_Side_69,North Indian,Side,1,146,0.323,0.342
+70,Mughlai_Drink_70,Mughlai,Drink,0,117,0.183,0.238
+71,Mughlai_Main_71,Mughlai,Main,1,383,0.115,0.505
+72,South Indian_Drink_72,South Indian,Drink,0,133,0.685,0.219
+73,North Indian_Dessert_73,North Indian,Dessert,1,185,0.871,0.463
+74,South Indian_Main_74,South Indian,Main,0,426,0.95,0.547
+75,Italian_Side_75,Italian,Side,1,91,0.449,0.457
+76,Chinese_Side_76,Chinese,Side,0,180,0.663,0.528
+77,Italian_Drink_77,Italian,Drink,0,68,0.162,0.24
+78,Chinese_Main_78,Chinese,Main,0,214,0.403,0.462
+79,Mughlai_Main_79,Mughlai,Main,1,294,0.354,0.247
+80,North Indian_Drink_80,North Indian,Drink,1,68,0.135,0.367
+81,North Indian_Dessert_81,North Indian,Dessert,0,190,0.776,0.523
+82,Chinese_Dessert_82,Chinese,Dessert,0,185,0.407,0.572
+83,North Indian_Dessert_83,North Indian,Dessert,0,102,0.766,0.295
+84,Italian_Main_84,Italian,Main,0,263,0.844,0.328
+85,Chinese_Dessert_85,Chinese,Dessert,0,165,0.419,0.583
+86,Mughlai_Drink_86,Mughlai,Drink,0,55,0.504,0.317
+87,Chinese_Main_87,Chinese,Main,1,232,0.812,0.516
+88,Italian_Main_88,Italian,Main,0,402,0.15,0.495
+89,Chinese_Side_89,Chinese,Side,1,190,0.229,0.505
+90,Italian_Side_90,Italian,Side,0,86,0.483,0.289
+91,South Indian_Main_91,South Indian,Main,1,373,0.173,0.234
+92,North Indian_Dessert_92,North Indian,Dessert,0,154,0.892,0.295
+93,Italian_Dessert_93,Italian,Dessert,0,125,0.439,0.233
+94,Italian_Drink_94,Italian,Drink,0,130,0.324,0.332
+95,Chinese_Side_95,Chinese,Side,0,193,0.522,0.223
+96,Chinese_Main_96,Chinese,Main,0,180,0.713,0.295
+97,North Indian_Side_97,North Indian,Side,0,104,0.882,0.289
+98,North Indian_Dessert_98,North Indian,Dessert,0,150,0.39,0.217
+99,Chinese_Dessert_99,Chinese,Dessert,1,109,0.168,0.266
+100,North Indian_Main_100,North Indian,Main,0,180,0.665,0.434
+101,South Indian_Dessert_101,South Indian,Dessert,0,101,0.963,0.223
+102,North Indian_Main_102,North Indian,Main,0,187,0.253,0.459
+103,Mughlai_Main_103,Mughlai,Main,0,207,0.17,0.59
+104,Italian_Dessert_104,Italian,Dessert,1,135,0.169,0.576
+105,Italian_Side_105,Italian,Side,0,104,0.476,0.573
+106,Mughlai_Dessert_106,Mughlai,Dessert,0,208,0.47,0.511
+107,Mughlai_Side_107,Mughlai,Side,1,90,0.635,0.352
+108,North Indian_Dessert_108,North Indian,Dessert,1,187,0.133,0.254
+109,Mughlai_Main_109,Mughlai,Main,0,376,1,0.599
+110,North Indian_Side_110,North Indian,Side,1,116,0.781,0.351
+111,Italian_Main_111,Italian,Main,0,180,0.959,0.442
+112,South Indian_Main_112,South Indian,Main,1,213,0.422,0.245
+113,South Indian_Drink_113,South Indian,Drink,0,42,0.568,0.541
+114,Chinese_Side_114,Chinese,Side,0,173,0.813,0.436
+115,Italian_Side_115,Italian,Side,0,180,0.658,0.482
+116,South Indian_Main_116,South Indian,Main,0,431,0.982,0.443
+117,South Indian_Side_117,South Indian,Side,0,130,0.914,0.339
+118,Chinese_Side_118,Chinese,Side,1,109,0.66,0.545
+119,North Indian_Dessert_119,North Indian,Dessert,0,163,0.792,0.226
+120,Chinese_Main_120,Chinese,Main,1,384,0.288,0.432
+121,Chinese_Main_121,Chinese,Main,0,330,0.215,0.261
+122,Chinese_Main_122,Chinese,Main,1,363,0.47,0.55
+123,Chinese_Side_123,Chinese,Side,1,140,0.273,0.216
+124,South Indian_Main_124,South Indian,Main,0,201,0.18,0.248
+125,North Indian_Side_125,North Indian,Side,0,113,0.216,0.332
+126,Chinese_Main_126,Chinese,Main,0,226,0.665,0.233
+127,Chinese_Dessert_127,Chinese,Dessert,1,150,0.102,0.547
+128,South Indian_Main_128,South Indian,Main,0,359,0.288,0.348
+129,Italian_Side_129,Italian,Side,1,166,0.578,0.488
+130,Italian_Main_130,Italian,Main,0,186,0.718,0.538
+131,Chinese_Drink_131,Chinese,Drink,0,57,0.503,0.413
+132,North Indian_Main_132,North Indian,Main,0,207,0.118,0.329
+133,Italian_Main_133,Italian,Main,0,204,0.901,0.437
+134,Italian_Drink_134,Italian,Drink,1,148,0.532,0.434
+135,South Indian_Drink_135,South Indian,Drink,0,79,0.488,0.251
+136,Mughlai_Main_136,Mughlai,Main,0,405,0.32,0.399
+137,South Indian_Main_137,South Indian,Main,1,329,0.303,0.346
+138,South Indian_Side_138,South Indian,Side,1,141,0.357,0.269
+139,South Indian_Dessert_139,South Indian,Dessert,0,120,0.469,0.593
+140,North Indian_Main_140,North Indian,Main,0,399,0.926,0.202
+141,Italian_Dessert_141,Italian,Dessert,0,151,0.936,0.423
+142,Mughlai_Side_142,Mughlai,Side,0,123,0.285,0.587
+143,Italian_Drink_143,Italian,Drink,0,59,0.318,0.246
+144,Mughlai_Side_144,Mughlai,Side,0,116,0.555,0.573
+145,North Indian_Main_145,North Indian,Main,0,357,0.509,0.419
+146,North Indian_Side_146,North Indian,Side,0,119,0.829,0.302
+147,Mughlai_Drink_147,Mughlai,Drink,1,114,0.526,0.442
+148,Mughlai_Drink_148,Mughlai,Drink,0,108,0.848,0.586
+149,South Indian_Main_149,South Indian,Main,1,316,0.285,0.352
+150,Italian_Dessert_150,Italian,Dessert,1,149,0.858,0.256

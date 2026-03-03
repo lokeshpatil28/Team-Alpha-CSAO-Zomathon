@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+backend/.venv/
+data_generation/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large generated files
+feature_matrix.csv
+training_data.csv
+snapshots.csv
+orders.csv
+
+# Logs
+*.log
